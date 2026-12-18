@@ -1,0 +1,146 @@
+[
+  {
+    "number": 1,
+    "slug": "variables",
+    "folder": "leccion1_variables",
+    "source": "example/leccion1_variables/_variables.kt",
+    "title_es": "Variables y val",
+    "title_en": "Variables and val"
+  },
+  {
+    "number": 2,
+    "slug": "types",
+    "folder": "leccion2_types",
+    "source": "example/leccion2_types/_types.kt",
+    "title_es": "Tipos y conversiones",
+    "title_en": "Types and conversions"
+  },
+  {
+    "number": 3,
+    "slug": "functions",
+    "folder": "leccion3_functions",
+    "source": "example/leccion3_functions/_functions.kt",
+    "title_es": "Funciones",
+    "title_en": "Functions"
+  },
+  {
+    "number": 4,
+    "slug": "control_flow",
+    "folder": "leccion4_control_flow",
+    "source": "example/leccion4_control_flow/_control_flow.kt",
+    "title_es": "Condiciones y bucles",
+    "title_en": "Conditions and loops"
+  },
+  {
+    "number": 5,
+    "slug": "collections",
+    "folder": "leccion5_collections",
+    "source": "example/leccion5_collections/_collections.kt",
+    "title_es": "Colecciones",
+    "title_en": "Collections"
+  },
+  {
+    "number": 6,
+    "slug": "strings",
+    "folder": "leccion6_strings",
+    "source": "example/leccion6_strings/_strings.kt",
+    "title_es": "Texto y Unicode",
+    "title_en": "Text and Unicode"
+  },
+  {
+    "number": 7,
+    "slug": "null_safety",
+    "folder": "leccion7_null_safety",
+    "source": "example/leccion7_null_safety/_null_safety.kt",
+    "title_es": "Null safety",
+    "title_en": "Null safety"
+  },
+  {
+    "number": 8,
+    "slug": "data_models",
+    "folder": "leccion8_data_models",
+    "source": "example/leccion8_data_models/_data_models.kt",
+    "title_es": "Data classes",
+    "title_en": "Data classes"
+  },
+  {
+    "number": 9,
+    "slug": "sealed_classes",
+    "folder": "leccion9_sealed_classes",
+    "source": "example/leccion9_sealed_classes/_sealed_classes.kt",
+    "title_es": "Estados y sealed",
+    "title_en": "States and sealed classes"
+  },
+  {
+    "number": 10,
+    "slug": "errors",
+    "folder": "leccion10_errors",
+    "source": "example/leccion10_errors/_errors.kt",
+    "title_es": "Errores y validación",
+    "title_en": "Errors and validation"
+  },
+  {
+    "number": 11,
+    "slug": "extensions",
+    "folder": "leccion11_extensions",
+    "source": "example/leccion11_extensions/_extensions.kt",
+    "title_es": "Funciones de extensión",
+    "title_en": "Extension functions"
+  },
+  {
+    "number": 12,
+    "slug": "generics",
+    "folder": "leccion12_generics",
+    "source": "example/leccion12_generics/_generics.kt",
+    "title_es": "Genéricos",
+    "title_en": "Generics"
+  },
+  {
+    "number": 13,
+    "slug": "lambdas",
+    "folder": "leccion13_lambdas",
+    "source": "example/leccion13_lambdas/_lambdas.kt",
+    "title_es": "Lambdas y pipelines",
+    "title_en": "Lambdas and pipelines"
+  },
+  {
+    "number": 14,
+    "slug": "resources",
+    "folder": "leccion14_resources",
+    "source": "example/leccion14_resources/_resources.kt",
+    "title_es": "Recursos y use",
+    "title_en": "Resources and use"
+  },
+  {
+    "number": 15,
+    "slug": "concurrency",
+    "folder": "leccion15_concurrency",
+    "source": "example/leccion15_concurrency/_concurrency.kt",
+    "title_es": "Threads y sincronización",
+    "title_en": "Threads and synchronization"
+  },
+  {
+    "number": 16,
+    "slug": "testing",
+    "folder": "leccion16_testing",
+    "source": "example/leccion16_testing/_testing.kt",
+    "title_es": "Pruebas y check",
+    "title_en": "Tests and check"
+  },
+  {
+    "number": 17,
+    "slug": "areas",
+    "folder": "leccion17_areas",
+    "source": "example/leccion17_areas/_areas.kt",
+    "title_es": "Áreas con menú y validación",
+    "title_en": "Areas with a validated menu"
+  },
+  {
+    "number": 18,
+    "slug": "oop",
+    "folder": "leccion18_oop",
+    "source": "example/leccion18_oop/_oop.kt",
+    "title_es": "OOP, contratos y composición",
+    "title_en": "OOP, contracts, and composition"
+  }
+]
